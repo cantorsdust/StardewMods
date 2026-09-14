@@ -1,0 +1,19 @@
+{
+  // Съобщения в играта
+  "message.enabled": "Вече можеш отново да ловиш легендарни риби. Натисни {{key}} пак, за да го изключиш.",
+  "message.disabled": "Вече не можеш да ловиш легендарни риби. Натисни {{key}} пак, за да го включиш.",
+
+  // Интерфейс на Generic Mod Config Menu
+  "config.options": "Настройки",
+  "config.catch-limit.name": "Лимит на улова за всяка риба",
+  "config.catch-limit.desc": "Колко често можеш да уловиш всяка легендарна риба.",
+  "config.catch-limit.Unlimited": "Без ограничение",
+  "config.catch-limit.OnePerDay": "По една от всяка на ден",
+  "config.catch-limit.OnePerWeek": "По една от всяка на седмица",
+  "config.catch-limit.OnePerSeason": "По една от всяка на сезон",
+  "config.catch-limit.OnePerYear": "По една от всяка на година",
+
+  "config.controls": "Управление",
+  "config.toggle-key.name": "Клавиш за превключване",
+  "config.toggle-key.desc": "Клавиш, който превключва възможността да ловиш отново легендарни риби."
+}

@@ -1,0 +1,21 @@
+{
+  // Овощни дървета
+  "config.fruit-trees": "Овощни дървета",
+  "config.fruit-trees.instantly-age.name": "Незабавно съзряване",
+  "config.fruit-trees.instantly-age.desc": "Дали овощните дървета незабавно да достигат иридиево качество.",
+  "config.fruit-trees.instantly-grow.name": "Незабавен растеж",
+  "config.fruit-trees.instantly-grow.desc": "Дали овощните дървета да растат незабавно през нощта.",
+  "config.fruit-trees.instantly-grow-in-winter.name": "Незабавен растеж през зимата",
+  "config.fruit-trees.instantly-grow-in-winter.desc": "Дали овощните дървета да растат незабавно през зимата, ако „Незабавен растеж“ също е включен.",
+  "config.fruit-trees.instantly-grow-when-invalid.name": "Незабавен растеж при неподходящи условия",
+  "config.fruit-trees.instantly-grow-when-invalid.desc": "Дали овощните дървета да растат незабавно дори когато обичайно не биха могли, например твърде близо до друго дърво.",
+
+  // Диви дървета
+  "config.trees": "Диви дървета",
+  "config.trees.instantly-grow.name": "Незабавен растеж",
+  "config.trees.instantly-grow.desc": "Дали дивите дървета да растат незабавно през нощта.",
+  "config.trees.instantly-grow-in-winter.name": "Незабавен растеж през зимата",
+  "config.trees.instantly-grow-in-winter.desc": "Дали дивите дървета да растат незабавно през зимата, ако „Незабавен растеж“ също е включен.",
+  "config.trees.instantly-grow-when-invalid.name": "Незабавен растеж при неподходящи условия",
+  "config.trees.instantly-grow-when-invalid.desc": "Дали дивите дървета да растат незабавно дори когато обичайно не биха могли, например твърде близо до друго дърво."
+}
