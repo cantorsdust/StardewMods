@@ -1,0 +1,73 @@
+{
+  // Съобщения в играта
+  "message.config-reloaded": "Времето тече различно сега...",
+  "message.speed-changed": "10 минути се усещат като {{seconds}} секунди.",
+  "message.time-stopped": "Времето спря...",
+  "message.time-resumed": "Времето отново тече нормално...",
+  "message.on-time-change.time-stopped": "Внезапно времето спря...",
+  "message.on-location-change.time-stopped-globally": "Изглежда, че времето спря навсякъде...",
+  "message.on-location-change.time-stopped-here": "Усеща се, сякаш времето е спряло тук...",
+  "message.on-location-change.time-speed-here": "Тук 10 минути се усещат като {{seconds}} секунди...",
+  "message.host-missing-mod": "Не можеш да промениш времето, защото домакинът няма инсталиран TimeSpeed.",
+  "message.host-access-denied": "Не можеш да промениш времето, защото домакинът не го позволява.",
+
+  // Интерфейс на Generic Mod Config Menu
+  "config.farmhand-warning": "Настройките на домакина важат за тази запазена игра. Все още можеш да променяш настройките по-долу, но като помощник-фермер ще работи само управлението.",
+
+  // Основни настройки
+  "config.general-options": "Основни настройки",
+  "config.enable-on-festival-days.name": "Включване през фестивални дни",
+  "config.enable-on-festival-days.desc": "Дали да се променя продължителността на игровия тик през фестивалните дни.",
+  "config.location-notify.name": "Показване на информация за времето при преход",
+  "config.location-notify.desc": "Дали да се показва съобщение за настройките на времето при влизане на ново място.",
+
+  // Секунди за игрова минута
+  "config.seconds-per-minute": "Секунди за игрова минута",
+  "config.indoors-speed.name": "На закрито",
+  "config.indoors-speed.desc": "Броят секунди в една игрова минута на закрито.",
+  "config.outdoors-speed.name": "На открито",
+  "config.outdoors-speed.desc": "Броят секунди в една игрова минута на открито.",
+  "config.mine-speed.name": "Мини",
+  "config.mine-speed.desc": "Броят секунди в една игрова минута в мините.",
+  "config.skull-cavern-speed.name": "Пещерата на черепа",
+  "config.skull-cavern-speed.desc": "Броят секунди в една игрова минута в Пещерата на черепа.",
+  "config.volcano-dungeon-speed.name": "Вулканично подземие",
+  "config.volcano-dungeon-speed.desc": "Броят секунди в една игрова минута във Вулканичното подземие.",
+
+  // Спиране на времето
+  "config.freeze-time": "Спиране на времето",
+  "config.anywhere-at-time.name": "Час за спиране на времето",
+  "config.anywhere-at-time.desc": "Часът, в който времето да спре навсякъде. Трябва да е в 24-часов формат: от 600 (06:00) до 2400 (полунощ) или 2600 (02:00). Задай 2600, за да изключиш настройката.",
+  "config.freeze-before-passing-out.name": "Спиране на времето преди 02:00",
+  "config.freeze-before-passing-out.desc": "Дали времето да спира навсякъде преди играчите да припаднат, тоест в 01:50. Това е в допълнение към настройката „{{freezeTimeAt}}“.",
+  "config.freeze-time-indoors.name": "На закрито",
+  "config.freeze-time-indoors.desc": "Дали времето да спира на закрито.",
+  "config.freeze-time-outdoors.name": "На открито",
+  "config.freeze-time-outdoors.desc": "Дали времето да спира на открито.",
+  "config.freeze-time-mine.name": "Мини",
+  "config.freeze-time-mine.desc": "Дали времето да спира в мините.",
+  "config.freeze-time-skull-cavern.name": "Пещерата на черепа",
+  "config.freeze-time-skull-cavern.desc": "Дали времето да спира в Пещерата на черепа.",
+  "config.freeze-time-volcano-dungeon.name": "Вулканично подземие",
+  "config.freeze-time-volcano-dungeon.desc": "Дали времето да спира във Вулканичното подземие.",
+  "config.freeze-time-freeze-names.name": "Места за спиране на времето",
+  "config.freeze-time-freeze-names.desc": "Имената на местата, на които времето да спира. Можеш да видиш имената им в играта с мода Debug Mode. Изреди няколко, разделени със запетаи.",
+  "config.freeze-time-dont-freeze-names.name": "Изключения за спиране на времето",
+  "config.freeze-time-dont-freeze-names.desc": "Имената на местата, на които времето да не спира независимо от предишните настройки. Можеш да видиш имената им в играта с мода Debug Mode. Изреди няколко, разделени със запетаи.",
+
+  // Мултиплейър
+  "config.multiplayer": "Мултиплейър",
+  "config.let-farmhands-manage-time.name": "Управление на времето от помощник-фермерите",
+  "config.let-farmhands-manage-time.description": "Когато си домакин на запазена игра в мултиплейър, дали другите играчи могат да спират времето или да променят скоростта му, ако и те имат инсталиран мода.",
+
+  // Управление
+  "config.controls": "Управление",
+  "config.freeze-time-key.name": "Спиране на времето",
+  "config.freeze-time-key.desc": "Клавишът, който спира или пуска времето. Спирането остава в сила, докато не пуснеш времето, а пускането - докато не влезеш на ново място с настройки за времето.",
+  "config.slow-time-key.name": "Забавяне на времето",
+  "config.slow-time-key.desc": "Клавишът, който забавя времето с една секунда на всеки 10 игрови минути. Комбинирай с Ctrl за 100 секунди, Shift за 10 секунди или Alt за 0,1 секунди.",
+  "config.speed-up-time-key.name": "Ускоряване на времето",
+  "config.speed-up-time-key.desc": "Клавишът, който ускорява времето с една секунда на всеки 10 игрови минути. Комбинирай с Ctrl за 100 секунди, Shift за 10 секунди или Alt за 0,1 секунди.",
+  "config.reload-key.name": "Презареждане на настройките",
+  "config.reload-key.desc": "Клавишът, който презарежда всички стойности от файла config.json и ги прилага веднага. Ако времето е било спряно с клавиш, ще остане спряно."
+}
